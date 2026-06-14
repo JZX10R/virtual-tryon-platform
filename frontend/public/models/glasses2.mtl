@@ -1,0 +1,30 @@
+# 3ds Max Wavefront OBJ Exporter v0.97b - (c)2007 guruware
+# File Created: 18.04.2011 15:25:20
+
+newmtl 10308_Metal_Fframe_Reading_Glasses_Rim
+	Ns 0.0000
+	Ni 1.5000
+	d 0.5000
+	Tr 0.5000
+	Tf 0.5000 0.5000 0.5000 
+	illum 2
+	Ka 0.6627 0.6627 0.6627
+	Kd 0.6627 0.6627 0.6627
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka glasses2.jpg
+    map_Kd glasses2.jpg
+
+newmtl 10308_Metal_Fframe_Reading_Glasses
+	Ns 0.0000
+	Ni 1.5000
+	d 1.0000
+	Tr 0.0000
+	Tf 1.0000 1.0000 1.0000 
+	illum 2
+	Ka 0.6627 0.6627 0.6627
+	Kd 0.6627 0.6627 0.6627
+	Ks 0.0000 0.0000 0.0000
+	Ke 0.0000 0.0000 0.0000
+	map_Ka 10308_Metal_Frame_Reading_Glasses_V1_Diffuse.jpg
+	map_Kd 10308_Metal_Frame_Reading_Glasses_V1_Diffuse.jpg
